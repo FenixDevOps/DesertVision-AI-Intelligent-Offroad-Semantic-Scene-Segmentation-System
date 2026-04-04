@@ -8,6 +8,13 @@
 A high-performance, end-to-end AI platform developed for the **2026 Off-Road Segmentation Hackathon**. This project leverages a custom-trained **DINOv2 (ViT-Base)** Vision Transformer backbone to provide real-time, pixel-level terrain analysis for autonomous off-road navigation.
 
 ---
+## 🌐 Live Demo
+
+🚀 Try the deployed application here:
+
+[![Hugging Face Spaces](https://img.shields.io/badge/Live%20Demo-Hugging%20Face%20Spaces-yellow?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/spaces/mangoud/DesertVision-AI-App)
+
+---
 
 ## 🚀 Key Features
 
