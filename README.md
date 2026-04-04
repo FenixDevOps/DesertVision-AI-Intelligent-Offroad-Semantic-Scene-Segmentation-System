@@ -365,12 +365,3 @@ This project is part of the **2026 Off-Road Segmentation Hackathon Challenge**.
 
 **Built with  for the 2026 Hackathon Challenge.**
 
-If you use this project in research, please cite:
-```bibtex
-@misc{offroad2026,
-  title={Off-Road Vision AI: Semantic Scene Segmentation},
-  author={Bathini Manikanta},
-  year={2026},
-  howpublished={\url{https://github.com/FenixDevOps/DesertVision-AI-Intelligent-Offroad-Semantic-Scene-Segmentation-System}}
-}
-```
