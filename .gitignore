@@ -1,0 +1,51 @@
+# =============================================
+# Large Model Checkpoints (Upload to HuggingFace)
+# =============================================
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# =============================================
+# Large Training Dataset (Upload to HuggingFace)
+# =============================================
+Offroad_Segmentation_Training_Dataset/
+
+# =============================================
+# Frontend Dependencies & Build
+# =============================================
+frontend/node_modules/
+frontend/dist/
+
+# =============================================
+# Python Cache
+# =============================================
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# =============================================
+# Logs
+# =============================================
+*.log
+frontend/build-err.log
+frontend/build-error.txt
+frontend/build.txt
+frontend/error_log.txt
+frontend/vite-err.log
+
+# =============================================
+# OS Files
+# =============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================================
+# IDE
+# =============================================
+.vscode/
+.idea/
+*.swp
